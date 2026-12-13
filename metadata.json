@@ -1,0 +1,6 @@
+{
+  "name": "Robo",
+  "description": "A precision desktop AI workstation for text and voice chat, persistent memory, and permission-gated document, presentation, and spreadsheet creation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
